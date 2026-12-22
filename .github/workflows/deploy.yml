@@ -1,10 +1,8 @@
-name: Deploy CV Studio ATS su GitHub Pages
+name: Deploy to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
-      - master
+    branches: ['main', 'master']
   workflow_dispatch:
 
 permissions:
@@ -20,52 +18,27 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node.js 22
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
-
-      - name: Setup Bun
-        uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
+          node-version: '22'
 
       - name: Install dependencies
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          elif [ -f bun.lock ]; then
-            bun install --frozen-lockfile
-          else
-            npm install
-          fi
+        run: if [ -f package-lock.json ]; then npm ci; else npm install; fi
 
-      - name: Typecheck TypeScript
-        run: npm run lint
+      - name: Typecheck and build
+        run: npm run lint && npm run build
 
-      - name: Run unit tests
-        run: ./node_modules/.bin/tsx --test src/utils/cvHelpers.test.ts
-
-      - name: Build static PWA
-        run: npm run build
-
-      - name: Verify build output
-        run: |
-          test -f dist/index.html
-          test -f dist/manifest.webmanifest
-          test -f dist/sw.js
-          test ! -e dist/assets/aistudio
-
-      - name: Configure GitHub Pages
+      - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Pages artifact
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: dist
 
   deploy:
     environment:

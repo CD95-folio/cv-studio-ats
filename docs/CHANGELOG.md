@@ -8,7 +8,7 @@ Tutte le modifiche rilevanti allo strumento sono registrate in questo documento.
   - **Esporta / Salva (icona Floppy disc)**: apre un popover rapido con **Stampa / Salva PDF A4** e **Scarica HTML autonomo**.
   - **Condividi (icona Condividi)**: apre la finestra di conferma **Condividi sul tuo Cloud**.
 - **Grafica SVG dedicata per README e documentazione** (`docs/assets/readme-banner.svg` e `docs/assets/architettura-flussi.svg`).
-- **Workflow di auto-deploy GitHub Pages** (`.github/workflows/deploy.yml`) con supporto `bun.lock`/`package-lock.json`, typecheck, test unitari, build PWA e verifica automatica di `dist/`.
+- **Workflow di auto-deploy GitHub Pages** (`.github/workflows/deploy.yml`) basato su Node.js 22 + `npm` (`npm ci` / `npm install`), typecheck, build PWA e pubblicazione automatica di `dist/`.
 
 ### Modificato
 - **Dipendenze allineate per CI e `npm install`**: aggiornato `esbuild` a `^0.28.0` per soddisfare il peer opzionale richiesto da Vite 8 (risolvendo il conflitto `ERESOLVE`) e aggiunto `dev-dist/` a `.gitignore`.

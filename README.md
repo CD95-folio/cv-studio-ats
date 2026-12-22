@@ -102,7 +102,7 @@ Il progetto include il workflow automatico [`.github/workflows/deploy.yml`](./.g
 
 1. Carica il repository su GitHub (branch `main` o `master`).
 2. In **Settings → Pages → Build and deployment → Source**, seleziona **GitHub Actions**.
-3. Ad ogni push (o avvio manuale dalla scheda **Actions**), la pipeline esegue installazione dipendenze, typecheck (`npm run lint`), test unitari, build PWA (`npm run build`), verifica di `dist/` e pubblicazione automatica.
+3. Ad ogni push (o avvio manuale dalla scheda **Actions**), la pipeline esegue installazione dipendenze (`npm ci` o `npm install`), typecheck (`npm run lint`), build PWA (`npm run build`) e pubblicazione automatica di `dist/`.
 4. Nessuna variabile d'ambiente o chiave API è richiesta.
 
 ---

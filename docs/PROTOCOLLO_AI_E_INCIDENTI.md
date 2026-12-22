@@ -13,3 +13,6 @@
 - **Rischio pubblicazione file privati su GitHub Pages**: eventuali allegati presenti in `public/assets/` verrebbero copiati automaticamente in `dist/`. Risolto ignorando le directory temporanee in `.gitignore` e aggiungendo una pulizia esplicita in `closeBundle` dentro `vite.config.ts`.
 - **Errori 404 su GitHub Pages in sottocartella**: risolto impostando `base: './'` in Vite e percorsi relativi `./` in `index.html` e nel manifest PWA.
 - **Modali `<dialog>` deformate verticalmente**: risolto fissando `height: fit-content; max-height: calc(100dvh - 2rem); margin: auto;` e pulsanti a pillola espliciti.
+- **Spia A4 bloccata al `100%` sul CV base**: `cvSheet.scrollHeight` includeva `min-height: 296mm`. Risolto sommando l'altezza effettiva e i margini dei singoli figli visibili dentro `#cv-sheet`.
+- **`B&N Puro` sovrascritto dal colore blu**: le proprietà inline `--accent*` su `<html>` battevano il selettore CSS `html[data-mode="bw"]`. Risolto rimuovendo le proprietà inline quando `colorMode === 'bw'`.
+- **Tooltip verticali sovrapposti nel dock fluttuante**: risolto posizionando tutti i tooltip e il popover esportazione **a sinistra** (`right: calc(100% + 12px)`) e attivando i tooltip solo su hover / `:focus-visible`.

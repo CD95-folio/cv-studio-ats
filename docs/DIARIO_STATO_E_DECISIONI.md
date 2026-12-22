@@ -21,3 +21,15 @@
 ### 5. Percorsi Relativi per GitHub Pages
 - **Decisione**: Configurazione `base: './'` in `vite.config.ts` e riferimenti `./` nel Web App Manifest e in `index.html`.
 - **Motivazione**: Prevenire errori 404 di icone, service worker e script quando il progetto viene ospitato in una sottocartella (`https://utente.github.io/nome-repo/`).
+
+### 6. Separazione delle Funzioni in Modali Dedicate e Menu Laterale
+- **Decisione**: Mantenere nella barra superiore solo i controlli di lavoro frequente (`Matrice`, `Lettera`, `Sezione`, `Pagina`, `Modifica`), evidenziare `Input Dati` e `Prompt & AI`, spostare le impostazioni secondarie nel `SideMenuDrawer` con `<select>` verticali e isolare `PrivacyModal`, `DataInputModal`, `AIModal` e `PaletteModal`.
+- **Motivazione**: Ridurre l'affollamento visivo sopra il foglio A4 e tenere la nota privacy chiaramente distinta dagli strumenti di inserimento dati e generazione prompt.
+
+### 7. Dock Fluttuante Esporta, Condividi e A4 %
+- **Decisione**: Raggruppare in basso a destra **Esporta / Salva** (Floppy disc con popover rapido PDF/HTML), **Condividi Cloud** e il bollino **A4 %** (mantenendo le voci di esportazione/condivisione anche nel menu laterale), con tooltip laterali a sinistra.
+- **Motivazione**: Rendere immediate le azioni finali senza appesantire la barra superiore ed evitare che i tooltip verticali si sovrappongano ai pulsanti adiacenti.
+
+### 8. Misura Reale Contenuto A4 e Reset Token in `B&N Puro`
+- **Decisione**: Misurare l'altezza effettiva dei figli visibili del foglio CV (invece di `scrollHeight`, falsato da `min-height: 296mm`) e rimuovere le CSS custom properties inline `--accent*` quando `colorMode === 'bw'`.
+- **Motivazione**: Garantire una percentuale A4 fedele alla densità reale del testo (es. ~`76%` sul profilo base) e un nero puro `#000000` effettivo senza override inline.

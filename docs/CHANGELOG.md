@@ -2,6 +2,18 @@
 
 Tutte le modifiche rilevanti allo strumento sono registrate in questo documento.
 
+## [1.2.0] — Dock Fluttuante Esporta/Condividi e Documentazione Visiva
+### Aggiunto
+- **Pulsanti fluttuanti Esporta e Condividi (`FloatingActionButtons`)**: affiancati in colonna verticale sopra il bollino percentuale A4 (mantenendo le stesse voci anche nel menu laterale **Menu**):
+  - **Esporta / Salva (icona Floppy disc)**: apre un popover rapido con **Stampa / Salva PDF A4** e **Scarica HTML autonomo**.
+  - **Condividi (icona Condividi)**: apre la finestra di conferma **Condividi sul tuo Cloud**.
+- **Grafica SVG dedicata per README e documentazione** (`docs/assets/readme-banner.svg` e `docs/assets/architettura-flussi.svg`).
+
+### Modificato
+- **Tooltip laterali a sinistra** su tutti gli elementi del dock fluttuante (`.floating-dock`) attivati solo su hover e `:focus-visible`, con esclusione completa in fase di stampa (`@media print`).
+- **Allineamento simmetrico** delle schede `.ai-dropzone` nella finestra `Input Dati` (pulsante carica file allineato inline e aree di testo della stessa altezza).
+- **Aggiornamento completo di `README.md` e di tutta la suite `/docs/`** alla struttura attuale del progetto.
+
 ## [1.1.0] — Riorganizzazione UI, Menu Laterale e Finestre Dedicate
 ### Modificato
 - **Barra superiore alleggerita**: mantiene solo i controlli principali (`Matrice`, `Lettera`, `+ Sezione`, `+ Pagina`, `Modifica`), evidenzia `Input Dati` e `Prompt & AI`, e sposta tutte le funzioni secondarie nel nuovo **menu laterale hamburger** (`SideMenuDrawer`) con selettori verticali.

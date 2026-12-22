@@ -9,19 +9,23 @@
 
 ## 2. Funzionalità Chiave
 - [ ] Switch tra le 3 matrici fittizie (`Amministrativa`, `Supporto Clienti`, `Tecnica`).
-- [ ] Alternanza `Colore` / `B&N Puro` (la foto caricata resta a colori naturali).
-- [ ] Barra colori apribile con avviso preventivo, modifica globale degli accenti e `Reset colore`.
-- [ ] Foto `ON/OFF`, dimensione (`32/38/42mm`), forma (`Tonda`/`Arrot.`), upload `Da PC` e Drag & Drop funzionanti.
+- [ ] Alternanza `Colore` / `B&N Puro` nel menu laterale `Menu` e in `PaletteModal` (la foto caricata resta a colori naturali e gli accenti `--accent*` vengono ripuliti in B&N).
+- [ ] `PaletteModal` apribile con avviso preventivo, modifica globale degli accenti e `Reset colore`.
+- [ ] Foto `ON/OFF`, dimensione (`32/38/42mm`), forma (`Tonda`/`Arrot.`), upload dal PC e Drag & Drop funzionanti.
 - [ ] GDPR `IT` / `EN` / `OFF`.
 - [ ] Cover Letter `OFF` di default e auto-`ON` alla digitazione nel corpo lettera.
-- [ ] `+ Aggiungi sezione` inserita prima di Lingue/GDPR con pulsante `Elimina` nascosto in stampa.
-- [ ] `+ Aggiungi pagina` aggiunge un foglio A4 editabile con `Elimina pagina` nascosto in stampa.
+- [ ] `+ Sezione` inserita prima di Lingue/GDPR con pulsante `Elimina` nascosto in stampa.
+- [ ] `+ Pagina` aggiunge un foglio A4 editabile con `Elimina pagina` nascosto in stampa.
 - [ ] Avviso pagina singola ATS visibile quando A4 > 100% o si aggiunge una pagina.
-- [ ] Pannello `Input Dati, AI & Privacy`: lettura `.txt`/`.md`, avviso chiaro per `.pdf`/`.doc`/`.docx`, copia prompt funzionante, controlli BYOK disabilitati.
+- [ ] `DataInputModal`: lettura `.txt`/`.md`, avviso chiaro per `.pdf`/`.doc`/`.docx`, passaggio diretto del testo a `AIModal`.
+- [ ] `AIModal`: anteprima e copia prompt funzionanti, controlli BYOK disabilitati (`Solo Demo UI`).
+- [ ] `PrivacyModal`: finestra completamente separata da Input Dati e AI, raggiungibile dal menu laterale e dal footer.
+- [ ] `SideMenuDrawer`: apertura/chiusura hamburger con `Escape`, clic esterno e selettori verticali.
+- [ ] Dock fluttuante (`FloatingActionButtons` + `FloatingA4Badge`): Floppy disc apre popover `PDF A4` / `HTML autonomo`, Condividi apre `CloudShareModal`, bollino A4 mostra solo `%` reale con tooltip e apre `AtsTipsModal`.
 - [ ] Modale `Info` all'avvio con checkbox `"Non mostrare più all'avvio"` salvata in `localStorage`.
 - [ ] Modale `Condividi` avvisa chiaramente prima di aprire un dominio cloud esterno.
 - [ ] `Scarica HTML` genera un file standalone completo delle modifiche correnti.
-- [ ] `Stampa / PDF` rimuove toolbar, pannelli, bordi di editing e avvisi mantenendo margini A4 a zero.
+- [ ] `Stampa / PDF` rimuove toolbar, drawer, dock fluttuante, modali, bordi di editing e avvisi mantenendo margini A4 a zero.
 
 ## 3. Qualità Tecnica e PWA
 - [ ] Test unitari (`npx --yes tsx --test src/utils/cvHelpers.test.ts`) superati.

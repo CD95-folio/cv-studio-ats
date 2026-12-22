@@ -12,9 +12,13 @@
 - `pwa-maskable-512x512.png`: Icona con margine di sicurezza centrale per ritagli adattivi Android (`purpose: "maskable"`).
 - `apple-touch-icon.png`: Icona PNG 180×180 per aggiunta alla schermata Home su iOS Safari.
 
+## Asset per Documentazione (`docs/assets/`)
+- `readme-banner.svg`: Banner hero del `README.md` realizzato nella palette ufficiale (`#151925`, `#3157D5`, `#C3D2EE`, `#E9E7E4`, `#A69D93`, `#FFFFFF`), senza immagini esterne né emoji.
+- `architettura-flussi.svg`: Diagramma vettoriale del flusso 100% client-side (UI → Stato locale → Fogli A4 → Stampa/HTML/PWA).
+
 ## Font e Risorse Esterne
 - Unica risorsa esterna opzionale: Google Font `Archivo` (caricato via `<link>` in `index.html` con fallback automatico sui font di sistema e caching `CacheFirst` tramite Service Worker).
-- Nessuna libreria CSS o JS caricata da CDN di terze parti.
+- Nessuna libreria CSS/JS né badge di stato caricati da CDN di terze parti.
 
 ## Uscite verso Servizi Esterni
-- Il pulsante **Condividi** apre un modale di conferma dedicato (`CloudShareModal`) prima di aprire in nuova scheda servizi cloud esterni (Google Drive, Microsoft OneDrive, Dropbox), chiarendo che nessun file viene trasmesso automaticamente.
+- Il pulsante **Condividi** (sia nel menu laterale sia nel dock fluttuante) apre un modale di conferma dedicato (`CloudShareModal`) prima di aprire in nuova scheda servizi cloud esterni (Google Drive, Microsoft OneDrive, Dropbox), chiarendo che nessun file viene trasmesso automaticamente.

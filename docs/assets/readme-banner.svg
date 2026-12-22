@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="CV Studio ATS — Editor client-side per Curriculum Vitae A4 ATS-friendly">
+  <defs>
+    <filter id="shadowSheet" x="-10%" y="-10%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#151925" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadowFab" x="-25%" y="-25%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#151925" flood-opacity="0.24"/>
+    </filter>
+    <clipPath id="bannerClip">
+      <rect width="1200" height="420" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+  <!-- Canvas background -->
+  <rect width="1200" height="420" fill="#E9E7E4"/>
+  <!-- Subtle architectural grid lines -->
+  <g opacity="0.32" stroke="#C3D2EE" stroke-width="1">
+    <line x1="0" y1="68" x2="1200" y2="68"/>
+    <line x1="720" y1="0" x2="720" y2="420"/>
+    <line x1="1152" y1="0" x2="1152" y2="420"/>
+  </g>
+
+  <!-- Top dark bar inspired by app toolbar -->
+  <rect x="0" y="0" width="1200" height="58" rx="0" fill="#151925"/>
+  <rect x="0" y="0" width="1200" height="18" fill="#151925"/>
+  <text x="48" y="36" fill="#FFFFFF" font-family="Archivo, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="800" letter-spacing="0.2">CV Studio ATS</text>
+
+  <!-- Mock top-bar controls -->
+  <rect x="210" y="16" width="126" height="26" rx="6" fill="#232A3E" stroke="#3A445E" stroke-width="1"/>
+  <text x="273" y="33" text-anchor="middle" fill="#E9E7E4" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600">Matrice: Admin</text>
+
+  <rect x="348" y="16" width="84" height="26" rx="6" fill="#232A3E" stroke="#3A445E" stroke-width="1"/>
+  <text x="390" y="33" text-anchor="middle" fill="#E9E7E4" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600">+ Sezione</text>
+
+  <rect x="444" y="16" width="80" height="26" rx="6" fill="#232A3E" stroke="#3A445E" stroke-width="1"/>
+  <text x="484" y="33" text-anchor="middle" fill="#E9E7E4" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600">+ Pagina</text>
+
+  <rect x="920" y="16" width="96" height="26" rx="6" fill="#FFFFFF"/>
+  <text x="968" y="33" text-anchor="middle" fill="#151925" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="700">Input Dati</text>
+
+  <rect x="1026" y="16" width="102" height="26" rx="6" fill="#3157D5"/>
+  <text x="1077" y="33" text-anchor="middle" fill="#FFFFFF" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="700">Prompt &amp; AI</text>
+
+  <!-- Right Hamburger hint -->
+  <rect x="1138" y="16" width="32" height="26" rx="6" fill="#232A3E" stroke="#3A445E" stroke-width="1"/>
+  <line x1="1146" y1="24" x2="1162" y2="24" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="1146" y1="29" x2="1162" y2="29" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="1146" y1="34" x2="1162" y2="34" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Left Editorial Copy Block -->
+  <text x="56" y="138" fill="#3157D5" font-family="Archivo, system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="1.6">TOOL CLIENT-SIDE · PWA OFFLINE · STAMPA A4</text>
+  <text x="56" y="192" fill="#151925" font-family="Archivo, system-ui, -apple-system, sans-serif" font-size="48" font-weight="900" letter-spacing="-0.8">CV Studio ATS</text>
+  <text x="56" y="232" fill="#31394D" font-family="Archivo, system-ui, -apple-system, sans-serif" font-size="19" font-weight="500">Crea, modifica e stampa Curriculum Vitae lineari</text>
+  <text x="56" y="258" fill="#31394D" font-family="Archivo, system-ui, -apple-system, sans-serif" font-size="19" font-weight="500">direttamente nel browser, senza server né tracciamento.</text>
+
+  <!-- Attribute chips (clean, grounded, zero emoji) -->
+  <g font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="700">
+    <rect x="56" y="290" width="136" height="32" rx="16" fill="#FFFFFF" stroke="#C3D2EE" stroke-width="1.5"/>
+    <circle cx="74" cy="306" r="4.5" fill="#1B7A4A"/>
+    <text x="86" y="310" fill="#151925">100% Client-Side</text>
+
+    <rect x="202" y="290" width="128" height="32" rx="16" fill="#FFFFFF" stroke="#C3D2EE" stroke-width="1.5"/>
+    <circle cx="220" cy="306" r="4.5" fill="#3157D5"/>
+    <text x="232" y="310" fill="#151925">Stampa PDF A4</text>
+
+    <rect x="340" y="290" width="166" height="32" rx="16" fill="#FFFFFF" stroke="#C3D2EE" stroke-width="1.5"/>
+    <circle cx="358" cy="306" r="4.5" fill="#151925"/>
+    <text x="370" y="310" fill="#151925">GitHub Pages Ready</text>
+
+    <rect x="516" y="290" width="114" height="32" rx="16" fill="#FFFFFF" stroke="#C3D2EE" stroke-width="1.5"/>
+    <circle cx="534" cy="306" r="4.5" fill="#A69D93"/>
+    <text x="546" y="310" fill="#151925">Zero Server</text>
+  </g>
+
+  <text x="56" y="366" fill="#5D6475" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600">Colonna singola · hyphens: none · Palette personalizzabile · Esportazione HTML autonoma</text>
+
+  <!-- Right Mockup: A4 Sheet -->
+  <g filter="url(#shadowSheet)">
+    <rect x="760" y="88" width="290" height="314" rx="4" fill="#FFFFFF"/>
+  </g>
+  <!-- Top accent stripe on sheet -->
+  <rect x="760" y="88" width="290" height="4" fill="#3157D5"/>
+
+  <!-- CV Header -->
+  <rect x="784" y="110" width="128" height="16" rx="3" fill="#151925"/>
+  <rect x="784" y="132" width="176" height="7" rx="2" fill="#3157D5"/>
+  <rect x="784" y="146" width="150" height="5" rx="2" fill="#9AA3B5"/>
+  <rect x="784" y="156" width="124" height="5" rx="2" fill="#9AA3B5"/>
+
+  <!-- Avatar circle -->
+  <circle cx="1002" cy="134" r="24" fill="#E9E7E4" stroke="#C3D2EE" stroke-width="2"/>
+  <circle cx="1002" cy="128" r="8" fill="#A69D93"/>
+  <path d="M986 151c2-8 9-12 16-12s14 4 16 12" fill="#A69D93"/>
+
+  <!-- Divider -->
+  <line x1="784" y1="176" x2="1026" y2="176" stroke="#3157D5" stroke-width="1.5"/>
+
+  <!-- Section 1: Profilo -->
+  <rect x="784" y="188" width="84" height="6" rx="2" fill="#3157D5"/>
+  <rect x="784" y="201" width="242" height="5" rx="2" fill="#2F374B" opacity="0.72"/>
+  <rect x="784" y="211" width="224" height="5" rx="2" fill="#2F374B" opacity="0.62"/>
+  <rect x="784" y="221" width="186" height="5" rx="2" fill="#2F374B" opacity="0.52"/>
+
+  <!-- Section 2: Esperienza -->
+  <rect x="784" y="242" width="112" height="6" rx="2" fill="#3157D5"/>
+  <line x1="784" y1="252" x2="1026" y2="252" stroke="#C3D2EE" stroke-width="1"/>
+  <rect x="784" y="262" width="144" height="6" rx="2" fill="#151925"/>
+  <rect x="976" y="262" width="50" height="5" rx="2" fill="#7D8699"/>
+  <circle cx="788" cy="278" r="2" fill="#3157D5"/>
+  <rect x="796" y="275" width="220" height="5" rx="2" fill="#2F374B" opacity="0.66"/>
+  <circle cx="788" cy="289" r="2" fill="#3157D5"/>
+  <rect x="796" y="286" width="198" height="5" rx="2" fill="#2F374B" opacity="0.58"/>
+
+  <!-- Section 3: Competenze -->
+  <rect x="784" y="308" width="76" height="6" rx="2" fill="#3157D5"/>
+  <line x1="784" y1="318" x2="1026" y2="318" stroke="#C3D2EE" stroke-width="1"/>
+  <rect x="784" y="328" width="234" height="5" rx="2" fill="#2F374B" opacity="0.65"/>
+  <rect x="784" y="339" width="206" height="5" rx="2" fill="#2F374B" opacity="0.55"/>
+
+  <!-- Section 4: Lingue / GDPR -->
+  <rect x="784" y="359" width="54" height="6" rx="2" fill="#3157D5"/>
+  <rect x="784" y="371" width="168" height="5" rx="2" fill="#2F374B" opacity="0.58"/>
+  <rect x="784" y="387" width="224" height="3.5" rx="1.5" fill="#A69D93" opacity="0.65"/>
+
+  <!-- Floating Action Dock (Floppy Export, Share, A4 76%) -->
+  <g filter="url(#shadowFab)">
+    <!-- Export Floppy -->
+    <circle cx="1108" cy="242" r="22" fill="#151925" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M1101 235h11l3 3v11a1.5 1.5 0 0 1-1.5 1.5h-12.5a1.5 1.5 0 0 1-1.5-1.5v-12.5a1.5 1.5 0 0 1 1.5-1.5z" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+    <rect x="1104" y="244" width="8" height="6" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="1105" y1="235" x2="1105" y2="240" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="1110" y1="235" x2="1110" y2="240" stroke="#FFFFFF" stroke-width="1.5"/>
+
+    <!-- Share -->
+    <circle cx="1108" cy="298" r="22" fill="#3157D5" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="1114" cy="291" r="2.7" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="1101" cy="298" r="2.7" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="1114" cy="305" r="2.7" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    <line x1="1103.5" y1="296.6" x2="1111.5" y2="292.4" stroke="#FFFFFF" stroke-width="1.8"/>
+    <line x1="1103.5" y1="299.4" x2="1111.5" y2="303.6" stroke="#FFFFFF" stroke-width="1.8"/>
+
+    <!-- A4 76% badge -->
+    <circle cx="1108" cy="358" r="25" fill="#1B7A4A" stroke="#FFFFFF" stroke-width="2.5"/>
+    <text x="1108" y="363" text-anchor="middle" fill="#FFFFFF" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="800">76%</text>
+  </g>
+  </g>
+</svg>

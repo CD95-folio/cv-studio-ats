@@ -1,12 +1,12 @@
 # Roadmap e Integrazioni — CV Studio ATS
 
-## Stato Attuale (v1.0.0 — Live in locale)
-- Editor CV ATS-friendly a colonna singola con 3 matrici fittizie.
-- Editabilità totale a schermo, Drag & Drop foto, modalità Colore / B&N Puro e barra colori personalizzabile con reset.
-- Sezioni personalizzate e pagine A4 aggiuntive con avviso automatico pagina singola.
-- Pannello `Input Dati, AI & Privacy` con lettura locale `.txt`/`.md`, generatore prompt per AI esterne e nota privacy.
-- Modale informativo iniziale (`localStorage` opt-out) e modale di conferma apertura Cloud esterno.
-- Esportazione HTML standalone, stampa PDF A4 pulita e PWA installabile offline.
+## Stato Attuale (v1.2.0 — Live in locale)
+- Editor CV ATS-friendly a colonna singola con 3 matrici fittizie ed editabilità totale a schermo.
+- Barra superiore essenziale + **menu laterale hamburger** (`SideMenuDrawer`) con selettori verticali.
+- Finestre modali dedicate e separate per **Input Dati** (`.txt`/`.md`), **Prompt & AI** (BYOK demo disabilitata), **Privacy & Trasparenza**, **Stile e Palette Colori** (con avviso e reset), **Guida ATS**, **Condividi sul tuo Cloud** e **Info**.
+- Dock fluttuante rapido in basso a destra con **Esporta / Salva (Floppy disc + popover PDF/HTML)**, **Condividi Cloud** e **bollino A4 %** (tooltip dinamico + consigli ATS).
+- Drag & Drop foto, modalità Colore / B&N Puro, sezioni personalizzate e pagine A4 aggiuntive con avviso pagina singola.
+- Esportazione HTML standalone, stampa PDF A4 pulita (`margin: 0`) e PWA installabile offline.
 
 ## Predisposizioni Future (Non attive nella demo)
 1. **Integrazione Live BYOK (Bring Your Own Key)**:

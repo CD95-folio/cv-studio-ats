@@ -18,7 +18,10 @@ Modalità **B&N Puro** (`data-mode="bw"`): imposta `--night` e `--accent` a `#00
 ## Architettura dei Componenti
 - **Barra superiore ordinata (`.toolbar`)**: una sola riga pulita su desktop con i soli comandi essenziali (`Matrice`, `Lettera`, `+ Sezione`, `+ Pagina`, `Modifica`), i due pulsanti messi in evidenza (`Input Dati`, `Prompt & AI`) e il pulsante hamburger `Menu`.
 - **Menu laterale hamburger (`.side-drawer`)**: pannello laterale a destra con selettori verticali ordinati per tutte le funzioni secondarie (`Stile e Colori`, `Foto Profilo`, `Clausola GDPR`, `Stampa / PDF`, `Scarica HTML`, `Condividi Cloud`, `Privacy & Trasparenza`, `Info`, `Installa App`).
-- **Bollino fluttuante A4 (`.floating-a4-badge`)**: posizionato in basso a destra (nascosto in stampa), mostra solo la percentuale di riempimento e cambia colore (`verde` OK, `giallo` quasi pieno, `rosso` oltre 1 pagina o multipagina). Al passaggio del mouse spiega il perché del colore; al clic apre la finestra `Guida ATS e Impaginazione A4`.
+- **Dock fluttuante rapido (`.floating-dock`)**: colonna verticale fissata in basso a destra (nascosta in stampa) con tooltip orientati **a sinistra** per evitare sovrapposizioni tra pulsanti (attivi su hover o `:focus-visible`, mai bloccati dopo clic su mobile/modali):
+  - **Esporta / Salva (`#fab-export-btn`, icona Floppy disc)**: apre un popover laterale rapido con `Stampa / Salva PDF A4` e `Scarica HTML autonomo` (chiudibile con clic esterno o `Escape`).
+  - **Condividi (`#fab-share-btn`, icona Condividi)**: apre la finestra di conferma `Condividi sul tuo Cloud`.
+  - **Bollino riempimento A4 (`#floating-a4-badge`)**: mostra solo la percentuale reale di riempimento e cambia colore (`verde` OK, `giallo` quasi pieno, `rosso` oltre 1 pagina o multipagina). Al passaggio del mouse spiega il perché del colore; al clic apre la finestra `Guida ATS e Impaginazione A4`.
 - **Finestre modali dedicate (`<dialog class="site-dialog">`)**: ogni funzione ha una propria finestra centrata, senza barre intrusive sopra il CV:
   - `Input Dati` (testo CV + annuncio opzionale con Drag & Drop `.txt`/`.md`).
   - `Prompt & AI` (generazione/copia prompt ATS + predisposizione BYOK disabilitata).
@@ -30,4 +33,4 @@ Modalità **B&N Puro** (`data-mode="bw"`): imposta `--night` e `--accent` a `#00
 
 ## Stampa A4 (`@media print`)
 - Regola `@page { size: A4 portrait; margin: 0; }`.
-- Toolbar, drawer laterale, bollino fluttuante A4, modali, banner, toast e pulsanti `Elimina` sono completamente nascosti in stampa.
+- Toolbar, drawer laterale, dock fluttuante (Floppy, Condividi, bollino A4), popover esportazione, modali, banner, toast e pulsanti `Elimina` sono completamente nascosti in stampa.

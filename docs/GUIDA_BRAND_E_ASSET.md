@@ -1,0 +1,20 @@
+# Guida Brand e Asset — CV Studio ATS
+
+## Identità e Voce
+- **Nome prodotto**: CV Studio ATS
+- **Tono di voce**: Chiaro, sobrio, pratico e onesto. Nessuno slogan promozionale, nessuna promessa di funzioni AI non attive, nessuna emoji nell'interfaccia.
+- **Principio guida**: Distinguere sempre con chiarezza tra ciò che funziona subito in locale e ciò che rappresenta una predisposizione futura.
+
+## Asset Statici (`public/`)
+- `icon.svg`: Icona vettoriale del foglio A4 stilizzato nei colori di riferimento (`#151925`, `#FFFFFF`, `#3157D5`, `#C3D2EE`, `#E9E7E4`).
+- `pwa-192x192.png`: Icona raster standard per installazione browser/Android (`purpose: "any"`).
+- `pwa-512x512.png`: Icona raster ad alta risoluzione (`purpose: "any"`).
+- `pwa-maskable-512x512.png`: Icona con margine di sicurezza centrale per ritagli adattivi Android (`purpose: "maskable"`).
+- `apple-touch-icon.png`: Icona PNG 180×180 per aggiunta alla schermata Home su iOS Safari.
+
+## Font e Risorse Esterne
+- Unica risorsa esterna opzionale: Google Font `Archivo` (caricato via `<link>` in `index.html` con fallback automatico sui font di sistema e caching `CacheFirst` tramite Service Worker).
+- Nessuna libreria CSS o JS caricata da CDN di terze parti.
+
+## Uscite verso Servizi Esterni
+- Il pulsante **Condividi** apre un modale di conferma dedicato (`CloudShareModal`) prima di aprire in nuova scheda servizi cloud esterni (Google Drive, Microsoft OneDrive, Dropbox), chiarendo che nessun file viene trasmesso automaticamente.

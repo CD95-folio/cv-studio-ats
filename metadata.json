@@ -1,0 +1,6 @@
+{
+  "name": "CV Studio ATS — Tool Client-Side",
+  "description": "Demo interattiva client-side per la creazione, modifica e stampa PDF A4 di CV ATS-friendly. Elaborazione interamente locale nel browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

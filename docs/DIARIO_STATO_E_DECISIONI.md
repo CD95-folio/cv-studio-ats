@@ -33,3 +33,7 @@
 ### 8. Misura Reale Contenuto A4 e Reset Token in `B&N Puro`
 - **Decisione**: Misurare l'altezza effettiva dei figli visibili del foglio CV (invece di `scrollHeight`, falsato da `min-height: 296mm`) e rimuovere le CSS custom properties inline `--accent*` quando `colorMode === 'bw'`.
 - **Motivazione**: Garantire una percentuale A4 fedele alla densità reale del testo (es. ~`76%` sul profilo base) e un nero puro `#000000` effettivo senza override inline.
+
+### 9. Scrollbar Minimal Cobalto/Notte e Modali Ancorate
+- **Decisione**: Definire scrollbar globali sottili (`10px` con `border: 2px solid transparent`, traccia trasparente, nessuna freccia) basate sui token attivi `var(--accent)` / `#151925`, e usare `.site-dialog-pinned` + `.modal-contact-card` a 2 righe (`Scopri di più o contattami qui:` in grassetto + link portfolio) in `InfoModal` e `PrivacyModal`.
+- **Motivazione**: Evitare il flash della barra nativa su hover/click senza introdurre tracce grigie o tonalità `--warm-gray`, e mantenere sempre leggibile il contatto autore con i pulsanti `Inizia` e `Ho capito` interamente visibili su `1280×680`.

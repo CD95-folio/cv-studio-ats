@@ -30,6 +30,8 @@ Modalità **B&N Puro** (`data-mode="bw"`): imposta `--night` e `--accent` a `#00
   - `Guida ATS e Impaginazione A4` (lunghezza, parole chiave, stile ATS, numero pagine).
   - `Condividi sul tuo Cloud` (avviso di uscita esterna).
   - `Info` (funzioni attive ora vs concept futuri, opt-out in `localStorage`).
+- **Scheda contatti nelle modali (`.modal-contact-card`)**: presente in `Info` e `Privacy & Trasparenza` con bordo sinistro in `var(--accent)`, dicitura in grassetto su prima riga (`Scopri di più o contattami qui:`) e link diretto `cd95-folio.github.io` evidenziato sulla seconda riga; intestazione e footer (`Inizia` / `Ho capito`) restano ancorati tramite `.site-dialog-pinned`.
+- **Barre di scorrimento**: pillola sottile (`10px` con `border: 2px solid transparent`, traccia trasparente, nessuna freccia) basata dinamicamente su `var(--accent)` / `#151925` (`scrollbar-width: thin` come fallback su browser non WebKit) così da evitare ritorni alla barra nativa su hover/click.
 
 ## Stampa A4 (`@media print`)
 - Regola `@page { size: A4 portrait; margin: 0; }`.

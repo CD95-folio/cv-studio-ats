@@ -2,6 +2,11 @@
 
 Tutte le modifiche rilevanti allo strumento sono registrate in questo documento.
 
+## [1.2.2] — Barra di scorrimento minimal e scheda Portfolio leggibile
+### Modificato
+- **Barre di scorrimento (`src/index.css`)**: rimossa la traccia grigia e il cursore `--warm-gray`; adottata una pillola sottile su traccia trasparente coerente con la palette Cobalto/Notte (`var(--accent)` / `#151925`, `var(--accent-dark)` su pressione), senza frecce né ritorno alla barra nativa su hover/click.
+- **Scheda contatti Portfolio in `InfoModal` e `PrivacyModal`**: sostituita la riga piatta inline con `.modal-contact-card` (bordo sinistro d'accento, titolo **`Scopri di più o contattami qui:`** in grassetto su prima riga e link **`cd95-folio.github.io`** su seconda riga), mantenendo `Inizia` sempre visibile senza scorrimento su schermi `1280×680`.
+
 ## [1.2.1] — Link Portfolio in Privacy e Info
 ### Aggiunto
 - Inserito il link al portfolio autore (**`https://cd95-folio.github.io/`**, tramite costanti centralizzate `AUTHOR_PORTFOLIO_URL` e `AUTHOR_PORTFOLIO_LABEL` in `src/data/cvData.ts`) nelle finestre **Privacy & Trasparenza** (`PrivacyModal`) e **Info** (`InfoModal`), mantenendo interamente fittizio il profilo CV di esempio (*Marco Rossi*).

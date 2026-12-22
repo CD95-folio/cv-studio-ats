@@ -19,10 +19,11 @@
 - [ ] Avviso pagina singola ATS visibile quando A4 > 100% o si aggiunge una pagina.
 - [ ] `DataInputModal`: lettura `.txt`/`.md`, avviso chiaro per `.pdf`/`.doc`/`.docx`, passaggio diretto del testo a `AIModal`.
 - [ ] `AIModal`: anteprima e copia prompt funzionanti, controlli BYOK disabilitati (`Solo Demo UI`).
-- [ ] `PrivacyModal`: finestra completamente separata da Input Dati e AI, raggiungibile dal menu laterale e dal footer, con link al portfolio autore (`cd95-folio.github.io`).
+- [ ] `PrivacyModal`: finestra completamente separata da Input Dati e AI, raggiungibile dal menu laterale e dal footer, con scheda contatti a 2 righe (`Scopri di più o contattami qui:` in grassetto + `cd95-folio.github.io`) completamente visibile su `1280×680`.
 - [ ] `SideMenuDrawer`: apertura/chiusura hamburger con `Escape`, clic esterno e selettori verticali.
 - [ ] Dock fluttuante (`FloatingActionButtons` + `FloatingA4Badge`): Floppy disc apre popover `PDF A4` / `HTML autonomo`, Condividi apre `CloudShareModal`, bollino A4 mostra solo `%` reale con tooltip e apre `AtsTipsModal`.
-- [ ] Modale `Info` all'avvio con checkbox `"Non mostrare più all'avvio"` salvata in `localStorage` e link al portfolio autore (`cd95-folio.github.io`).
+- [ ] Modale `Info` all'avvio con checkbox `"Non mostrare più all'avvio"` salvata in `localStorage`, scheda contatti a 2 righe in grassetto (`cd95-folio.github.io`) e pulsante `Inizia` completamente visibile senza scroll su `1280×680`.
+- [ ] Barre di scorrimento coerenti con la palette Cobalto/Notte (`var(--accent)` / `#151925` su traccia trasparente, zero frecce e nessun ritorno alla barra nativa su hover/click).
 - [ ] Modale `Condividi` avvisa chiaramente prima di aprire un dominio cloud esterno.
 - [ ] `Scarica HTML` genera un file standalone completo delle modifiche correnti.
 - [ ] `Stampa / PDF` rimuove toolbar, drawer, dock fluttuante, modali, bordi di editing e avvisi mantenendo margini A4 a zero.

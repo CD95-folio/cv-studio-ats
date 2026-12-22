@@ -98,11 +98,12 @@ npm run preview
 
 ## Pubblicazione su GitHub Pages
 
-Il progetto è configurato con `base: './'` in [`vite.config.ts`](./vite.config.ts) e percorsi relativi (`./`) nel manifest e in [`index.html`](./index.html), quindi funziona sia su dominio radice sia in una sottocartella (`https://utente.github.io/nome-repo/`).
+Il progetto include il workflow automatico [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) ed è configurato con `base: './'` in [`vite.config.ts`](./vite.config.ts) e percorsi relativi (`./`) nel manifest e in [`index.html`](./index.html), quindi funziona sia su dominio radice sia in una sottocartella (`https://utente.github.io/nome-repo/`).
 
-1. Esegui `npm run build`.
-2. Pubblica il contenuto della cartella `dist/` tramite GitHub Actions o branch dedicato (`gh-pages`).
-3. Nessuna variabile d'ambiente o chiave API è richiesta per il funzionamento del sito statico.
+1. Carica il repository su GitHub (branch `main` o `master`).
+2. In **Settings → Pages → Build and deployment → Source**, seleziona **GitHub Actions**.
+3. Ad ogni push (o avvio manuale dalla scheda **Actions**), la pipeline esegue installazione dipendenze, typecheck (`npm run lint`), test unitari, build PWA (`npm run build`), verifica di `dist/` e pubblicazione automatica.
+4. Nessuna variabile d'ambiente o chiave API è richiesta.
 
 ---
 

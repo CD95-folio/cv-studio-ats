@@ -3,6 +3,8 @@
 ## Struttura del Repository
 ```text
 /
+├── .github/
+│   └── workflows/deploy.yml          # Auto-deploy GitHub Pages (lint, test, build PWA)
 ├── README.md                         # Presentazione, architettura, avvio e guida estensione
 ├── index.html                        # Entry point HTML, meta PWA, font Archivo con fallback
 ├── metadata.json                     # Nome e descrizione dell'applicazione

@@ -2,6 +2,16 @@
 
 Tutte le modifiche rilevanti allo strumento sono registrate in questo documento.
 
+## [1.2.4] — Font Archivo locale e zero richieste a servizi terzi
+### Aggiunto / Modificato
+- **Font `Archivo` self-hosted (`@fontsource/archivo`)**: importati localmente i pesi `latin` (`400`, `400-italic`, `500`, `600`, `700`, `800`) in `src/main.tsx`. Rimossi tutti i collegamenti a `fonts.googleapis.com` / `fonts.gstatic.com` da `index.html`, `vite.config.ts` (`runtimeCaching`) e dall'HTML autonomo esportato (`src/utils/cvHelpers.ts`), con test unitario dedicato.
+- **Informativa `PrivacyModal` riscritta**: struttura chiara e diretta su hosting **GitHub Pages** (log tecnici e indirizzo IP con link ufficiale all'informativa privacy di GitHub), dati locali, font incorporati, assenza di pubblicità/profilazione/analytics e link esterni.
+
+## [1.2.3] — Sezione Hosting GitHub Pages in Privacy
+### Aggiunto
+- Aggiunta in `PrivacyModal` la sezione **Hosting e infrastruttura (GitHub Pages)** con nota sui log tecnici di connessione (es. indirizzo IP) e link ufficiale alla **GitHub Privacy Statement**.
+- Precisato in `Servizi esterni e font` che il font `Archivo` viene scaricato al primo avvio da Google Fonts (`fonts.googleapis.com` / `fonts.gstatic.com`) e poi salvato in cache locale dal Service Worker.
+
 ## [1.2.2] — Barra di scorrimento minimal e scheda Portfolio leggibile
 ### Modificato
 - **Barre di scorrimento (`src/index.css`)**: rimossa la traccia grigia e il cursore `--warm-gray`; adottata una pillola sottile su traccia trasparente coerente con la palette Cobalto/Notte (`var(--accent)` / `#151925`, `var(--accent-dark)` su pressione), senza frecce né ritorno alla barra nativa su hover/click.

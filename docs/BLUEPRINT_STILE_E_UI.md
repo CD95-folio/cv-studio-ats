@@ -11,7 +11,7 @@
 Modalità **B&N Puro** (`data-mode="bw"`): imposta `--night` e `--accent` a `#000000`, lasciando a colori naturali eventuali foto caricate dall'utente.
 
 ## Tipografia
-- Famiglia principale: `Archivo` (Google Fonts con fallback di sistema).
+- Famiglia principale: `Archivo` incorporato localmente (`@fontsource/archivo`, subset `latin`, zero richieste a Google Fonts, con fallback di sistema).
 - Numeri tabulari (`font-variant-numeric: tabular-nums`) su date e percentuale A4.
 - Regola vincolante: `hyphens: none`, zero emoji, zero barre/pallini grafici di livello.
 

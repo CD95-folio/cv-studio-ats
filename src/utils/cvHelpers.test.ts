@@ -116,4 +116,5 @@ test('generateStandaloneHtml outputs self-contained markup with chosen accent an
   assert.match(html, /data-photo-size="38"/);
   assert.match(html, /Pagina Extra/);
   assert.doesNotMatch(html, /data-edit="on"/);
+  assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/);
 });

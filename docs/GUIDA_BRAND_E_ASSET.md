@@ -17,8 +17,8 @@
 - `architettura-flussi.svg`: Diagramma vettoriale del flusso 100% client-side (UI → Stato locale → Fogli A4 → Stampa/HTML/PWA).
 
 ## Font e Risorse Esterne
-- Unica risorsa esterna opzionale: Google Font `Archivo` (caricato via `<link>` in `index.html` con fallback automatico sui font di sistema e caching `CacheFirst` tramite Service Worker).
-- Nessuna libreria CSS/JS né badge di stato caricati da CDN di terze parti.
+- Font `Archivo` incorporato localmente nel bundle tramite `@fontsource/archivo` (file `.woff2` precachati dal Service Worker, zero connessioni a Google Fonts o CDN esterne) con fallback di sistema.
+- Nessuna libreria CSS/JS, font né badge di stato caricati da CDN di terze parti.
 
 ## Uscite verso Servizi Esterni
 - Il pulsante **Condividi** (sia nel menu laterale sia nel dock fluttuante) apre un modale di conferma dedicato (`CloudShareModal`) prima di aprire in nuova scheda servizi cloud esterni (Google Drive, Microsoft OneDrive, Dropbox), chiarendo che nessun file viene trasmesso automaticamente.

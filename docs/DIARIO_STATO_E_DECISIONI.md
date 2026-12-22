@@ -37,3 +37,7 @@
 ### 9. Scrollbar Minimal Cobalto/Notte e Modali Ancorate
 - **Decisione**: Definire scrollbar globali sottili (`10px` con `border: 2px solid transparent`, traccia trasparente, nessuna freccia) basate sui token attivi `var(--accent)` / `#151925`, e usare `.site-dialog-pinned` + `.modal-contact-card` a 2 righe (`Scopri di più o contattami qui:` in grassetto + link portfolio) in `InfoModal` e `PrivacyModal`.
 - **Motivazione**: Evitare il flash della barra nativa su hover/click senza introdurre tracce grigie o tonalità `--warm-gray`, e mantenere sempre leggibile il contatto autore con i pulsanti `Inizia` e `Ho capito` interamente visibili su `1280×680`.
+
+### 10. Zero Servizi Terzi e Font `Archivo` Self-Hosted
+- **Decisione**: Incorporare `Archivo` localmente tramite `@fontsource/archivo` (subset `latin`), rimuovere ogni riferimento a Google Fonts da `index.html`, `vite.config.ts` e dall'HTML esportato (`cvHelpers.ts`), e documentare esplicitamente l'hosting **GitHub Pages** in `PrivacyModal`.
+- **Motivazione**: Evitare qualsiasi trasmissione automatica dell'indirizzo IP verso terze parti (inclusi CDN dei font) al caricamento della pagina, riducendo l'infrastruttura di rete al solo hosting statico GitHub Pages.

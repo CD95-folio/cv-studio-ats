@@ -6,7 +6,7 @@
 ├── .github/
 │   └── workflows/deploy.yml          # Auto-deploy GitHub Pages (lint, test, build PWA)
 ├── README.md                         # Presentazione, architettura, avvio e guida estensione
-├── index.html                        # Entry point HTML, meta PWA, font Archivo con fallback
+├── index.html                        # Entry point HTML e meta PWA (zero link esterni)
 ├── metadata.json                     # Nome e descrizione dell'applicazione
 ├── package.json                      # Dipendenze e script npm (dev, build, lint)
 ├── tsconfig.json                     # Configurazione TypeScript (+ vite-plugin-pwa/client)

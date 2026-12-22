@@ -48,44 +48,48 @@ export const PrivacyModal: React.FC<PrivacyModalProps> = ({ open, onClose }) => 
 
       <div className="site-dialog-scroll">
         <p className="site-dialog-lead">
-          Questa applicazione funziona interamente in locale sul tuo dispositivo. Non è collegata ad
-          alcun server applicativo, database o servizio di tracciamento.
+          Questa applicazione non usa pubblicità, profilazione, cookie di tracciamento né strumenti
+          di analisi. Tutti i dati del CV restano esclusivamente sul tuo dispositivo.
         </p>
 
         <div className="site-dialog-sections">
           <div className="site-dialog-block">
-            <h3>Elaborazione locale</h3>
+            <h3>Hosting e infrastruttura (GitHub Pages)</h3>
             <p className="modal-block-text">
-              Testi inseriti a mano, foto caricate o trascinate e file <code>.txt</code> /{' '}
-              <code>.md</code> letti tramite <code>FileReader</code> restano nella memoria del tuo
-              browser e non vengono mai inviati in rete.
+              Questa applicazione è ospitata su GitHub Pages. Durante la navigazione GitHub
+              registra dati tecnici, compreso l’indirizzo IP, per sicurezza e funzionamento del
+              servizio.
+            </p>
+            <p className="modal-block-text">
+              Dettagli:{' '}
+              <a
+                href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="modal-inline-link"
+              >
+                <span>Informativa privacy di GitHub (hosting del sito)</span>
+                <ExternalLink size={12} aria-hidden="true" />
+              </a>
             </p>
           </div>
 
           <div className="site-dialog-block">
-            <h3>Archiviazione e cookie</h3>
+            <h3>Dati locali, font incorporati e zero terzi</h3>
             <p className="modal-block-text">
-              Zero cookie di profilazione o analytics. L’unico dato salvato in{' '}
-              <code>localStorage</code> è la scelta facoltativa della casella “Non mostrare più
-              all’avvio” della finestra informativa iniziale.
+              Testi, foto, file <code>.txt</code>/<code>.md</code> (<code>FileReader</code>) e
+              l’unica preferenza in <code>localStorage</code> restano nel browser e non vengono
+              inviati a nessuno. Il font <code>Archivo</code> è incorporato in locale (zero Google
+              Fonts o CDN esterne).
             </p>
           </div>
 
           <div className="site-dialog-block">
-            <h3>Servizi esterni e font</h3>
+            <h3>Link esterni e funzioni AI dimostrativa</h3>
             <p className="modal-block-text">
-              L’unica risorsa esterna opzionale è il font <code>Archivo</code> (con fallback di
-              sistema). I collegamenti ai servizi Cloud in “Condividi” aprono una nuova scheda solo
-              dopo tua conferma esplicita, senza caricare file in automatico.
-            </p>
-          </div>
-
-          <div className="site-dialog-block">
-            <h3>Funzioni AI dimostrativa</h3>
-            <p className="modal-block-text">
-              Il pulsante “Prompt &amp; AI” prepara un testo da copiare manualmente negli appunti. La
-              sezione API BYOK è solo una predisposizione grafica disabilitata: nessuna chiamata{' '}
-              <code>fetch()</code> e nessuna memorizzazione di chiavi.
+              I link esterni (portfolio o servizi Cloud in “Condividi”, dopo tua conferma) seguono
+              le regole dei rispettivi siti. “Prompt &amp; AI” prepara testo locale; la sezione
+              BYOK è disabilitata (nessuna chiamata <code>fetch()</code> né raccolta di chiavi).
             </p>
           </div>
 

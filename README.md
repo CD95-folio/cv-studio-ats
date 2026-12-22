@@ -53,7 +53,7 @@ Nell'angolo in basso a destra sono sempre raggiungibili 3 pulsanti circolari con
 ### Struttura essenziale del progetto
 ```text
 /
-├── index.html                        # Entry point HTML, meta PWA, font Archivo
+├── index.html                        # Entry point HTML e meta PWA (zero link esterni)
 ├── vite.config.ts                    # Vite (base: './'), VitePWA e pulizia dist
 ├── public/                           # Icone PWA e icona vettoriale del brand
 ├── src/

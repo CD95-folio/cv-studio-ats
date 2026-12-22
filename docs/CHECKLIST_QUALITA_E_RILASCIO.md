@@ -19,7 +19,8 @@
 - [ ] Avviso pagina singola ATS visibile quando A4 > 100% o si aggiunge una pagina.
 - [ ] `DataInputModal`: lettura `.txt`/`.md`, avviso chiaro per `.pdf`/`.doc`/`.docx`, passaggio diretto del testo a `AIModal`.
 - [ ] `AIModal`: anteprima e copia prompt funzionanti, controlli BYOK disabilitati (`Solo Demo UI`).
-- [ ] `PrivacyModal`: finestra completamente separata da Input Dati e AI, raggiungibile dal menu laterale e dal footer, con scheda contatti a 2 righe (`Scopri di più o contattami qui:` in grassetto + `cd95-folio.github.io`) completamente visibile su `1280×680`.
+- [ ] `PrivacyModal`: finestra completamente separata da Input Dati e AI, con sezione **Hosting e infrastruttura (GitHub Pages)** + link all'informativa ufficiale di GitHub, nota sui dati locali/font incorporati, assenza di analytics/profilazione/pubblicità e scheda contatti a 2 righe (`cd95-folio.github.io`).
+- [ ] Zero richieste di rete a Google Fonts o CDN esterne (font `Archivo` incorporato localmente via `@fontsource/archivo`, verificato anche nell'HTML esportato).
 - [ ] `SideMenuDrawer`: apertura/chiusura hamburger con `Escape`, clic esterno e selettori verticali.
 - [ ] Dock fluttuante (`FloatingActionButtons` + `FloatingA4Badge`): Floppy disc apre popover `PDF A4` / `HTML autonomo`, Condividi apre `CloudShareModal`, bollino A4 mostra solo `%` reale con tooltip e apre `AtsTipsModal`.
 - [ ] Modale `Info` all'avvio con checkbox `"Non mostrare più all'avvio"` salvata in `localStorage`, scheda contatti a 2 righe in grassetto (`cd95-folio.github.io`) e pulsante `Inizia` completamente visibile senza scroll su `1280×680`.

@@ -2,6 +2,11 @@
 
 Tutte le modifiche rilevanti allo strumento sono registrate in questo documento.
 
+## [1.2.1] — Link Portfolio in Privacy e Info
+### Aggiunto
+- Inserito il link al portfolio autore (**`https://cd95-folio.github.io/`**, tramite costanti centralizzate `AUTHOR_PORTFOLIO_URL` e `AUTHOR_PORTFOLIO_LABEL` in `src/data/cvData.ts`) nelle finestre **Privacy & Trasparenza** (`PrivacyModal`) e **Info** (`InfoModal`), mantenendo interamente fittizio il profilo CV di esempio (*Marco Rossi*).
+- Apertura sicura in nuova scheda (`target="_blank" rel="noopener noreferrer"`) con icona `ExternalLink`.
+
 ## [1.2.0] — Dock Fluttuante Esporta/Condividi e Documentazione Visiva
 ### Aggiunto
 - **Pulsanti fluttuanti Esporta e Condividi (`FloatingActionButtons`)**: affiancati in colonna verticale sopra il bollino percentuale A4 (mantenendo le stesse voci anche nel menu laterale **Menu**):

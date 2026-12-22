@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { X } from 'lucide-react';
+import { ExternalLink, X } from 'lucide-react';
+import { AUTHOR_PORTFOLIO_LABEL, AUTHOR_PORTFOLIO_URL } from '../data/cvData';
 
 interface InfoModalProps {
   open: boolean;
@@ -76,6 +77,23 @@ export const InfoModal: React.FC<InfoModalProps> = ({
             <li>Integrazione live BYOK (Bring Your Own Key) verso API AI esterne.</li>
             <li>Importazione diretta e parsing strutturato di file PDF e Word lato client.</li>
           </ul>
+        </div>
+
+        <div className="site-dialog-block">
+          <h3>Contatti e Portfolio</h3>
+          <p className="modal-block-text">
+            Hai domande, feedback o vuoi vedere altri progetti? Visita il mio portfolio e
+            contattami da qui:{' '}
+            <a
+              href={AUTHOR_PORTFOLIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="modal-inline-link"
+            >
+              <span>{AUTHOR_PORTFOLIO_LABEL}</span>
+              <ExternalLink size={13} aria-hidden="true" />
+            </a>
+          </p>
         </div>
       </div>
 

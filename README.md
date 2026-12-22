@@ -134,6 +134,8 @@ Il progetto include il workflow automatico [`.github/workflows/deploy.yml`](./.g
 
 ---
 
-## Licenza e Dati Dimostrativi
+## Licenza, Contatti e Dati Dimostrativi
 
-Tutti i nominativi, indirizzi, contatti, aziende e certificazioni presenti nel codice sorgente sono interamente fittizi e pensati a scopo dimostrativo.
+Tutti i nominativi, indirizzi, contatti, aziende e certificazioni presenti nel CV di esempio sono interamente fittizi e pensati a scopo dimostrativo.
+
+Per segnalazioni, feedback o contatti: [cd95-folio.github.io](https://cd95-folio.github.io/) (link disponibile anche nelle finestre **Privacy & Trasparenza** e **Info** dentro l'app).

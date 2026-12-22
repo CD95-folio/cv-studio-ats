@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
-import { ShieldCheck, X } from 'lucide-react';
+import { ExternalLink, ShieldCheck, X } from 'lucide-react';
+import { AUTHOR_PORTFOLIO_LABEL, AUTHOR_PORTFOLIO_URL } from '../data/cvData';
 
 interface PrivacyModalProps {
   open: boolean;
@@ -84,6 +85,23 @@ export const PrivacyModal: React.FC<PrivacyModalProps> = ({ open, onClose }) => 
             Il pulsante “Prompt &amp; AI” prepara un testo da copiare manualmente negli appunti. La
             sezione API BYOK è solo una predisposizione grafica disabilitata: nessuna chiamata{' '}
             <code>fetch()</code> e nessuna memorizzazione di chiavi.
+          </p>
+        </div>
+
+        <div className="site-dialog-block">
+          <h3>Contatti e Portfolio</h3>
+          <p className="modal-block-text">
+            Per segnalazioni, collaborazioni o informazioni sul progetto puoi contattarmi tramite
+            il mio portfolio:{' '}
+            <a
+              href={AUTHOR_PORTFOLIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="modal-inline-link"
+            >
+              <span>{AUTHOR_PORTFOLIO_LABEL}</span>
+              <ExternalLink size={13} aria-hidden="true" />
+            </a>
           </p>
         </div>
       </div>

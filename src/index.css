@@ -1239,6 +1239,21 @@ dialog.site-dialog::backdrop {
   color: #4B5563;
 }
 
+.modal-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.modal-inline-link:hover,
+.modal-inline-link:focus-visible {
+  color: var(--accent-dark);
+}
+
 .site-dialog-foot {
   display: flex;
   flex-wrap: wrap;

@@ -22,3 +22,4 @@
 
 ## Uscite verso Servizi Esterni
 - Il pulsante **Condividi** (sia nel menu laterale sia nel dock fluttuante) apre un modale di conferma dedicato (`CloudShareModal`) prima di aprire in nuova scheda servizi cloud esterni (Google Drive, Microsoft OneDrive, Dropbox), chiarendo che nessun file viene trasmesso automaticamente.
+- Le finestre **Privacy & Trasparenza** e **Info** includono il collegamento esterno al portfolio dell'autore (`https://cd95-folio.github.io/`, con `target="_blank" rel="noopener noreferrer"`), separato dal profilo fittizio *Marco Rossi* mostrato nel CV demo.

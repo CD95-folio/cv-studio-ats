@@ -79,6 +79,9 @@ export const GDPR_TEXTS: Record<GdprMode, string> = {
   off: '',
 };
 
+export const AUTHOR_PORTFOLIO_URL = 'https://cd95-folio.github.io/';
+export const AUTHOR_PORTFOLIO_LABEL = 'cd95-folio.github.io';
+
 export const INITIAL_IDENTITY = {
   fullName: 'Marco Rossi',
   phone: '(+39) 000 0000000',

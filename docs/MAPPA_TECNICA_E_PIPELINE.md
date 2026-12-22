@@ -30,7 +30,7 @@
 - `classifyUploadedFile(fileName)` — distingue `.txt`/`.md` leggibili localmente da PDF/Word/altri formati.
 - `buildAiPrompt(cvText, jobText)` — genera il prompt ATS-friendly pronto per AI esterne.
 - `sanitizeFilename(raw, fallback)` & `generateStandaloneHtml(input)` — export HTML pulito e autoconclusivo.
-- `MATRICES`, `PALETTE_PRESETS`, `CLOUD_TARGETS`, `GDPR_TEXTS`, `INITIAL_IDENTITY`, `INITIAL_COVER_LETTER` — costanti tipizzate in `src/data/cvData.ts`.
+- `MATRICES`, `PALETTE_PRESETS`, `CLOUD_TARGETS`, `GDPR_TEXTS`, `AUTHOR_PORTFOLIO_URL`, `AUTHOR_PORTFOLIO_LABEL`, `INITIAL_IDENTITY`, `INITIAL_COVER_LETTER` — costanti tipizzate in `src/data/cvData.ts`.
 
 ## Come Ampliare il Progetto in Sicurezza
 1. **Nuova matrice CV**: estendere il tipo `MatrixKey` e l'oggetto `MATRICES` in `src/data/cvData.ts`.
